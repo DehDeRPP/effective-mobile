@@ -167,7 +167,7 @@ GET /api/v1/partner-stores?lat=55.7558&lon=37.6173
 
 Используем **Event-Driven Architecture** через Kafka - когда происходит событие (заказ в пути, корзина брошена), оно публикуется в очередь, а Notification Service его обрабатывает и отправляет PUSH.
 
-[ссылка на sequnce-diagramm]
+[Cсылка на диаграмму](https://drive.google.com/file/d/112KfswgJOFSFwpCq3j1XQYgC25NUlGv9/view?usp=drive_link)
 
 ## Как это работает (пример)
 
